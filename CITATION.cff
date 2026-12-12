@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use CorBas in your research, please cite it as below."
+type: software
+title: "CorBas: Corpus analysis software"
+abstract: "CorBas (Corpus Basra) is free corpus linguistics software for Windows: concordance, frequency, keyness, collocations, dispersion, n-grams, part-of-speech, dependency and USAS semantic tagging, semantic search and topic discovery."
+authors:
+  - family-names: "Mohsen"
+    given-names: "Muhammad Hussein Mahdi"
+    affiliation: "University of Basrah"
+    email: "corbas2026@gmail.com"
+version: "1.2.4"
+date-released: "2026-06-19"
+url: "https://mhdy54370-hub.github.io/CorBas-updates/"
+repository-code: "https://github.com/mhdy54370-hub/CorBas-updates"
+keywords:
+  - corpus linguistics
+  - concordancer
+  - keyness
+  - collocation
+  - dispersion
+  - semantic tagging
+  - USAS
+  - text analysis
+  - Arabic
